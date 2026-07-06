@@ -1,6 +1,6 @@
 # Burp Suite MCP Server
 
-基于 [PortSwigger/burp-extensions-mcp-server](https://github.com/PortSwigger/mcp-server)。
+基于 [PortSwigger/mcp-server](https://github.com/PortSwigger/mcp-server)。
 
 将 Burp Suite 接入 AI 客户端，通过 MCP 协议交互，**并且去除某些烦人的限制！！！**
 
@@ -11,7 +11,7 @@
 - [安装](#安装)
 - [客户端配置](#客户端配置)
 - [编译](#编译)
-- [坑](#坑)
+- [坑](#坑与魔改)
 
 ---
 
@@ -46,7 +46,7 @@ $env:JAVA_HOME = "D:\code\Java\jdk-21.0.7.6-hotspot"
 
 产物: `build/libs/burp-mcp-all.jar`
 
-## 坑
+## 坑与魔改
 
 ### 1. `Blocked browser request without Origin header`
 
